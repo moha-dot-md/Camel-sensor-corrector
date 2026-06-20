@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "newtonkit.h": "c",
+        "preprocessing.h": "c",
+        "converttime.h": "c",
+        "corrector.h": "c",
+        "stdint.h": "c",
+        "limits": "c"
+    },
+    "C_Cpp.errorSquiggles": "enabled"
+}
